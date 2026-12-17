@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111713" />
+    <title>Khempera — South African outdoor gear, compared</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Khempera home">
+        <span class="brand-mark">K</span>
+        <span>Khempera</span>
+      </a>
+      <div class="region-badge" title="Khempera is restricted to South Africa">🇿🇦 South Africa · ZAR</div>
+      <nav aria-label="Main navigation">
+        <a class="active" href="#discover">Discover</a>
+        <a href="#compare">Compare</a>
+      </nav>
+      <button class="avatar-button" type="button" aria-label="Account">KP</button>
+    </header>
+
+    <main>
+      <section class="hero" id="discover">
+        <p class="eyebrow">SOUTH AFRICA · OUT THERE, WELL EQUIPPED</p>
+        <h1>Find the right gear.<br><em>Compare without the climb.</em></h1>
+        <p class="hero-copy">Search outdoor equipment from South African suppliers, compare prices in rand, and get practical help choosing what fits your trip.</p>
+        <form class="search" id="search-form">
+          <label class="sr-only" for="search-input">Search outdoor equipment</label>
+          <span aria-hidden="true">⌕</span>
+          <input id="search-input" type="search" placeholder="Search tents, backpacks, stoves…" />
+          <button type="submit">Search gear</button>
+        </form>
+        <div class="popular">
+          <span>Popular:</span>
+          <button type="button" data-search="tent">Tents</button>
+          <button type="button" data-search="backpack">Backpacks</button>
+          <button type="button" data-search="sleeping bag">Sleeping bags</button>
+          <button type="button" data-search="stove">Stoves</button>
+        </div>
+      </section>
+
+      <section class="catalog">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SOUTH AFRICAN MARKETPLACE</p>
+            <h2 id="catalog-title">Popular this season</h2>
+            <small class="demo-note">Representative demo listings · prices are not live offers</small>
+          </div>
+          <p id="result-count" aria-live="polite"></p>
+        </div>
+
+        <div class="filters" aria-label="Product filters">
+          <button class="filter active" type="button" data-category="all">All gear</button>
+          <button class="filter" type="button" data-category="Shelter">Shelter</button>
+          <button class="filter" type="button" data-category="Packs">Packs</button>
+          <button class="filter" type="button" data-category="Sleep">Sleep</button>
+          <button class="filter" type="button" data-category="Cooking">Cooking</button>
+        </div>
+
+        <div class="store-sources" aria-labelledby="store-sources-title">
+          <strong id="store-sources-title">Store sources</strong>
+          <div id="store-source-list"></div>
+        </div>
+
+        <div class="product-grid" id="product-grid"></div>
+      </section>
+
+      <section class="compare-panel" id="compare" aria-labelledby="compare-title">
+        <div>
+          <p class="eyebrow">QUICK COMPARE</p>
+          <h2 id="compare-title">Choose up to three products</h2>
+        </div>
+        <div id="compare-slots" class="compare-slots">
+          <p>Select <strong>Add to compare</strong> on a product card.</p>
+        </div>
+        <button id="clear-compare" class="text-button" type="button">Clear</button>
+      </section>
+    </main>
+
+    <aside class="assistant" id="assistant" aria-label="Khempera gear assistant">
+      <div class="assistant-head">
+        <div>
+          <span class="assistant-mark">K</span>
+          <div><strong>Gear assistant</strong><small>Demo helper</small></div>
+        </div>
+        <button id="close-assistant" type="button" aria-label="Close assistant">×</button>
+      </div>
+      <div class="assistant-messages" id="assistant-messages">
+        <div class="assistant-message">Tell me your trip type, conditions, and budget. I’ll help narrow the gear options.</div>
+      </div>
+      <form id="assistant-form" class="assistant-form">
+        <label class="sr-only" for="assistant-input">Ask gear assistant</label>
+        <input id="assistant-input" placeholder="Ask for recommendations…" required />
+        <button type="submit" aria-label="Send">↑</button>
+      </form>
+    </aside>
+    <button class="assistant-launch" id="assistant-launch" type="button"><span>K</span> Ask Khempera</button>
+
+    <script src="app.js"></script>
+  </body>
+</html>
